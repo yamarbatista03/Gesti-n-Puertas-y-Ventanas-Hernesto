@@ -33,3 +33,10 @@ Aunque el sistema opera como una aplicación de escritorio en C# con arquitectur
 
 ## 📊 Estado Actual del Proyecto
 Proyecto en fase de estabilización y pruebas del módulo de cotizaciones automáticas, con el tablero de GitHub Projects actualizado al cierre técnico de la asignatura.
+
+## Control de Versiones y Gestión de Configuración
+
+* **Rama base (`principal`):** Mantiene la versión estable del sistema y la configuración de integración continua.
+* **Rama de trabajo (`feature/mejora-gestion-cotizacion`):** Se utiliza para desarrollar y documentar mejoras de forma aislada antes de integrarlas.
+* **Integración y versiones:** Los cambios se incorporan mediante Pull Request hacia `principal` y se identifican con etiquetas o versiones (`tags` / `releases`) para mantener la trazabilidad del proyecto.
+
